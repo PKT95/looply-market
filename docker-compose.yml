@@ -34,5 +34,5 @@ services:
       retries: 10  # 재시도 횟수 증가
       start_period: 30s  # 시작 대기 시간 추가
 
-  volumes:
-    mysql_data:
+#  volumes:
+#    mysql_data:
